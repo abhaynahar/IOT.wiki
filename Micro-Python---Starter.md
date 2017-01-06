@@ -14,5 +14,6 @@
 ### Sample Server Code
 
 Using ampy to upload index.html
-ampy --port /dev/<cu.SLAB_USBtoUART> put micro_python/index.html
-ampy --port /dev/<cu.SLAB_USBtoUART> ls
+> ampy --port /dev/<cu.SLAB_USBtoUART> put micro_python/index.html
+
+> ampy --port /dev/<cu.SLAB_USBtoUART> ls
