@@ -9,21 +9,9 @@
 [Installing AMPY](https://github.com/adafruit/ampy)
 
 ---
-### Connecting to WIFI
-
-### Sample Server Code
-
-Using ampy to upload index.html
-> ampy --port /dev/<cu.SLAB_USBtoUART> put micro_python/index.html
-
-
 
 ### Usage
 
 > sh flush_install.sh
 
 > sh setup_libs.sh
-
-
-
-> ampy --port /dev/<cu.SLAB_USBtoUART> ls
